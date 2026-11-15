@@ -1,0 +1,16 @@
+# core (needed for the synthetic demo + tests)
+numpy
+pandas
+scipy
+matplotlib
+pytest
+# real data (install when you move to real data)
+requests
+yfinance
+pystac-client
+planetary-computer
+odc-stac
+rioxarray
+xarray
+# paper trading
+alpaca-py
